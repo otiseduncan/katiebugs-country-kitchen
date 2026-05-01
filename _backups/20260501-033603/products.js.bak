@@ -1,0 +1,160 @@
+﻿window.KB_CATEGORIES = [
+  {
+    slug: "jams-jellies",
+    title: "Jams & Jellies",
+    description: "Sweet, fruity spreads made the old-fashioned way.",
+    page: "jams-jellies.html",
+    type: "jam"
+  },
+  {
+    slug: "pickles-relishes",
+    title: "Pickles & Relishes",
+    description: "Crunchy, tangy, and full of down-home flavor.",
+    page: "pickles-relishes.html",
+    type: "pickle"
+  },
+  {
+    slug: "dressings-sauces",
+    title: "Dressings & Sauces",
+    description: "Bold sauces and dressings for every meal.",
+    page: "dressings-sauces.html",
+    type: "sauce"
+  },
+  {
+    slug: "baking-mixes",
+    title: "Baking Mixes",
+    description: "Simple mixes for homemade comfort.",
+    page: "baking-mixes.html",
+    type: "mix"
+  },
+  {
+    slug: "gift-sets",
+    title: "Gift Sets",
+    description: "Thoughtful bundles made to share.",
+    page: "gift-sets.html",
+    type: "gift"
+  }
+];
+
+window.KB_PRODUCTS = [
+  {
+    slug: "strawberry-jam",
+    title: "Strawberry Jam",
+    category: "jams-jellies",
+    price: 6.99,
+    type: "jam",
+    tags: ["Best Seller", "Berry", "Small Batch", "No Artificial Colors"],
+    featured: true,
+    description: "Sweet, sun-ripened strawberries slow-cooked to perfection in small batches."
+  },
+  {
+    slug: "blackberry-jam",
+    title: "Blackberry Jam",
+    category: "jams-jellies",
+    price: 6.99,
+    type: "jam",
+    tags: ["Berry", "Small Batch"],
+    featured: true,
+    description: "Rich blackberry flavor with a classic homemade finish."
+  },
+  {
+    slug: "peach-preserves",
+    title: "Peach Preserves",
+    category: "jams-jellies",
+    price: 7.49,
+    type: "jam",
+    tags: ["Stone Fruit", "Small Batch"],
+    featured: true,
+    description: "Southern-style peach preserves with bright fruit flavor."
+  },
+  {
+    slug: "apple-butter",
+    title: "Apple Butter",
+    category: "jams-jellies",
+    price: 7.49,
+    type: "jam",
+    tags: ["Best Seller", "Small Batch"],
+    featured: false,
+    description: "Slow-cooked apple butter with warm country-kitchen spice."
+  },
+  {
+    slug: "dill-pickles",
+    title: "Dill Pickles",
+    category: "pickles-relishes",
+    price: 6.99,
+    type: "pickle",
+    tags: ["Mild", "Best Seller", "Small Batch"],
+    featured: true,
+    description: "Crisp dill pickles packed with classic flavor."
+  },
+  {
+    slug: "bread-butter-pickles",
+    title: "Bread & Butter Pickles",
+    category: "pickles-relishes",
+    price: 6.99,
+    type: "pickle",
+    tags: ["Mild", "Small Batch"],
+    featured: true,
+    description: "Sweet, tangy, and perfect on sandwiches."
+  },
+  {
+    slug: "hot-pepper-relish",
+    title: "Hot Pepper Relish",
+    category: "pickles-relishes",
+    price: 6.99,
+    type: "pickle",
+    tags: ["Hot", "Relish", "Small Batch"],
+    featured: false,
+    description: "A bold relish with a little country kick."
+  },
+  {
+    slug: "vidalia-onion-dressing",
+    title: "Vidalia Onion Dressing",
+    category: "dressings-sauces",
+    price: 6.99,
+    type: "sauce",
+    tags: ["Dressing", "Best Seller", "Small Batch"],
+    featured: true,
+    description: "Sweet onion flavor with a creamy, savory finish."
+  },
+  {
+    slug: "ranch-dressing",
+    title: "Ranch Dressing",
+    category: "dressings-sauces",
+    price: 6.99,
+    type: "sauce",
+    tags: ["Dressing", "Garlic", "Small Batch"],
+    featured: false,
+    description: "Creamy ranch with herbs and garlic."
+  },
+  {
+    slug: "marinara-sauce",
+    title: "Marinara Sauce",
+    category: "dressings-sauces",
+    price: 7.99,
+    type: "sauce",
+    tags: ["Sauce", "Best Seller"],
+    featured: true,
+    description: "Tomato-rich marinara made for pasta night."
+  },
+  {
+    slug: "buttermilk-pancake-mix",
+    title: "Buttermilk Pancake Mix",
+    category: "baking-mixes",
+    price: 5.99,
+    type: "mix",
+    tags: ["Small Batch", "Best Seller"],
+    featured: true,
+    description: "Fluffy pancakes with country breakfast flavor."
+  },
+  {
+    slug: "classic-gift-basket",
+    title: "Classic Gift Basket",
+    category: "gift-sets",
+    price: 29.99,
+    type: "gift",
+    tags: ["Giftable", "Best Seller"],
+    featured: true,
+    description: "A thoughtful bundle of Katie Bug's country kitchen favorites."
+  }
+];

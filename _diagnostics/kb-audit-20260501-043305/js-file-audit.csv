@@ -1,0 +1,8 @@
+﻿"File","SizeKB","LastWriteTime","Has_KB_PRODUCTS","Has_KB_CATEGORIES","ProductSlugCount","Has_Ingredients_Text","Has_Nutrition_Text","Has_Distributed_Text","Has_Header_Nav_Text"
+"app.js","16.14","5/1/2026 4:15:49 AM","True","True","25","True","False","False","True"
+"fruit-butters-products.js","2.92","5/1/2026 4:00:44 AM","True","True","9","True","False","False","True"
+"kb-auto-categories.js","4.24","5/1/2026 4:15:48 AM","False","True","22","False","False","False","True"
+"kb-auto-products.js","107.06","5/1/2026 4:15:49 AM","True","False","121","True","True","True","False"
+"kb-dom-cleanup.js","3.81","5/1/2026 4:31:03 AM","False","False","0","True","True","True","True"
+"products.js","8.7","5/1/2026 3:49:57 AM","True","True","19","True","True","False","True"
+"sauces-products.js","5.75","5/1/2026 3:56:34 AM","True","False","12","True","False","False","False"

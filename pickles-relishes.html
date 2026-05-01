@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katie Bug's Country Kitchen</title>
+  <meta name="description" content="Katie Bug's Country Kitchen - homemade jams, pickles, sauces, dressings, mixes, gift sets, and country kitchen favorites." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="category" data-category="pickles-relishes">
+  <div id="kb-header"></div>
+  <main>
+    <section id="category-hero" class="page-hero category"></section>
+    <section class="shop-layout">
+      <aside class="filters">
+        <h3>Filter Pickles</h3>
+        <label><input type="checkbox" data-filter="Mild"> Mild</label>
+        <label><input type="checkbox" data-filter="Hot"> Hot</label>
+        <label><input type="checkbox" data-filter="Relish"> Relish</label>
+        <label><input type="checkbox" data-filter="Best Seller"> Best Seller</label>
+        <button id="clear-filters" class="btn tiny">Clear Filters</button>
+      </aside>
+      <section class="shop-results">
+        <div class="toolbar">
+          <p><strong id="product-count">0</strong> products showing</p>
+          <select id="sort-products">
+            <option value="featured">Featured</option>
+            <option value="az">Name A-Z</option>
+            <option value="price-low">Price Low to High</option>
+            <option value="price-high">Price High to Low</option>
+          </select>
+        </div>
+        <div id="category-products" class="product-grid"></div>
+      </section>
+    </section>
+  </main>
+  <div id="kb-footer"></div>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/kb-pickles-quail-fix.js"></script>
+  <script src="assets/js/kb-active-categories.js"></script>
+  <script src="assets/js/kb-quail-eggs-top-marquee.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

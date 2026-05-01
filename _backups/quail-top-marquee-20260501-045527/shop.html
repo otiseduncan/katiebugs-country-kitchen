@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katie Bug's Country Kitchen</title>
+  <meta name="description" content="Katie Bug's Country Kitchen - homemade jams, pickles, sauces, dressings, mixes, gift sets, and country kitchen favorites." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="shop">
+  <div id="kb-header"></div>
+
+  <main>
+    <section class="page-hero small">
+      <div>
+        <p class="eyebrow">Browse the kitchen</p>
+        <h1>Shop All</h1>
+        <p>Explore jams, pickles, relishes, dressings, sauces, baking mixes, snacks, and gift sets.</p>
+      </div>
+    </section>
+
+    <section class="shop-layout">
+      <aside class="filters">
+        <h3>Shop by Category</h3>
+        <div id="side-categories"></div>
+
+        <h3>Filter By</h3>
+        <label><input type="checkbox" data-filter="Best Seller"> Best Seller</label>
+        <label><input type="checkbox" data-filter="Small Batch"> Small Batch</label>
+        <label><input type="checkbox" data-filter="No Artificial Colors"> No Artificial Colors</label>
+        <label><input type="checkbox" data-filter="Giftable"> Giftable</label>
+
+        <button id="clear-filters" class="btn tiny">Clear Filters</button>
+      </aside>
+
+      <section class="shop-results">
+        <div class="toolbar">
+          <p><strong id="product-count">0</strong> products showing</p>
+          <select id="sort-products">
+            <option value="featured">Featured</option>
+            <option value="az">Name A-Z</option>
+            <option value="price-low">Price Low to High</option>
+            <option value="price-high">Price High to Low</option>
+          </select>
+        </div>
+        <div id="all-products" class="product-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="kb-footer"></div>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/kb-pickles-quail-fix.js"></script>
+    <script src="assets/js/kb-quail-eggs-sitewide.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
