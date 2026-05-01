@@ -1,0 +1,1 @@
+﻿/* Disabled. Replaced with top quail egg marquee. */
